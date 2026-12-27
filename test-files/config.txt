@@ -1,0 +1,4 @@
+This is a configuration file.
+
+API_KEY: my-super-secret-key-123456
+Database connection string: password=secret123

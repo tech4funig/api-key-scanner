@@ -1,0 +1,2 @@
+# No external dependencies required for this scanner
+# All functionality uses Python's standard library
